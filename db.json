@@ -1,0 +1,365 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "aysegul_k",
+        "profilePic": "https://randomuser.me/api/portraits/women/12.jpg"
+      },
+      "image": "https://picsum.photos/id/237/600/400",
+      "caption": "Minik patiler, kocaman bir sevgi taşıyor.💕🐶✨",
+      "likes": 1250,
+      "timestamp": "2025-09-20T18:45:00"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "mehmet_c",
+        "profilePic": "https://randomuser.me/api/portraits/men/23.jpg"
+      },
+      "image": "https://picsum.photos/id/1011/600/400",
+      "caption": "Kano küreğini suya bırakan kız, gölün sessizliğini ritme dönüştürüyordu.🚣‍♀️✨",
+      "likes": 3420,
+      "timestamp": "2025-09-21T09:10:00"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "gülden_t",
+        "profilePic": "https://randomuser.me/api/portraits/women/7.jpg"
+      },
+      "image": "https://picsum.photos/id/1015/600/400",
+      "caption": "Doğa yürüyüşünden küçük bir anı 🌲🍃",
+      "likes": 890,
+      "timestamp": "2025-09-22T14:20:00"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "tülin_a",
+        "profilePic": "https://randomuser.me/api/portraits/women/25.jpg"
+      },
+      "image": "https://picsum.photos/id/1016/600/400",
+      "caption": "Küçük bir macera içim yollardayız✨",
+      "likes": 1520,
+      "timestamp": "2025-09-23T12:15:00"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "kaan_t",
+        "profilePic": "https://randomuser.me/api/portraits/men/30.jpg"
+      },
+      "image": "https://picsum.photos/id/1035/600/400",
+      "caption": "Gökkuşağını kaçıramazdım peki ya siz..🌅",
+      "likes": 2100,
+      "timestamp": "2025-09-24T19:00:00"
+    }
+  ],
+  "comments": [
+    {
+      "postId": "1",
+      "comments": [
+        {
+          "user": {
+            "id": 104,
+            "username": "murat_y",
+            "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+          },
+          "comment": "Harika kare 👏"
+        },
+        {
+          "user": {
+            "id": 105,
+            "username": "zeynep_oz",
+            "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+          },
+          "comment": "Ben de tam bu saatte sahildeydim 😍"
+        },
+        {
+          "user": {
+            "id": 106,
+            "username": "kaan_t",
+            "profilePic": "https://randomuser.me/api/portraits/men/19.jpg"
+          },
+          "comment": "Çok etkileyici bir manzara."
+        },
+        {
+          "user": {
+            "id": 107,
+            "username": "elif_ak",
+            "profilePic": "https://randomuser.me/api/portraits/women/33.jpg"
+          },
+          "comment": "Renkler tablo gibi 🌸"
+        }
+      ],
+      "id": "510e"
+    },
+    {
+      "postId": "2",
+      "comments": [
+        {
+          "user": {
+            "id": 108,
+            "username": "sude_ay",
+            "profilePic": "https://randomuser.me/api/portraits/women/56.jpg"
+          },
+          "comment": "En güzel ikili 😍"
+        },
+        {
+          "user": {
+            "id": 109,
+            "username": "canberk_77",
+            "profilePic": "https://randomuser.me/api/portraits/men/54.jpg"
+          },
+          "comment": "Hangi kitabı okuyorsun? 📚"
+        },
+        {
+          "user": {
+            "id": 110,
+            "username": "dilara_s",
+            "profilePic": "https://randomuser.me/api/portraits/women/61.jpg"
+          },
+          "comment": "Fotoğraf çok samimi 🌸"
+        }
+      ],
+      "id": "5d19"
+    },
+    {
+      "postId": "3",
+      "comments": [
+        {
+          "user": {
+            "id": 111,
+            "username": "cem_k",
+            "profilePic": "https://randomuser.me/api/portraits/men/67.jpg"
+          },
+          "comment": "Geçen hafta ben de buradaydım 🚶‍♂️"
+        },
+        {
+          "user": {
+            "id": 112,
+            "username": "melisa_t",
+            "profilePic": "https://randomuser.me/api/portraits/women/14.jpg"
+          },
+          "comment": "Çok huzurlu görünüyor 🍀"
+        },
+        {
+          "user": {
+            "id": 104,
+            "username": "murat_y",
+            "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+          },
+          "comment": "Mis gibi doğa havası 🌿"
+        },
+        {
+          "user": {
+            "id": 105,
+            "username": "zeynep_oz",
+            "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+          },
+          "comment": "Fotoğraf terapi gibi 🌞"
+        }
+      ],
+      "id": "9055"
+    }
+  ],
+  "profile": [
+    {
+      "id": "200",
+      "username": "Narla",
+      "profilePic": "public/profilepic.jpeg"
+    },
+    {
+      "id": "201",
+      "username": "emre_y",
+      "profilePic": "https://randomuser.me/api/portraits/men/28.jpg"
+    },
+    {
+      "id": "202",
+      "username": "nazli_t",
+      "profilePic": "https://randomuser.me/api/portraits/women/39.jpg"
+    },
+    {
+      "id": "203",
+      "username": "onur_a",
+      "profilePic": "https://randomuser.me/api/portraits/men/46.jpg"
+    },
+    {
+      "id": "204",
+      "username": "hazal_s",
+      "profilePic": "https://randomuser.me/api/portraits/women/50.jpg"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "205",
+      "username": "berk_k",
+      "profilePic": "https://randomuser.me/api/portraits/men/33.jpg"
+    },
+    {
+      "id": "206",
+      "username": "ayse_r",
+      "profilePic": "https://randomuser.me/api/portraits/women/21.jpg"
+    },
+    {
+      "id": "207",
+      "username": "furkan_m",
+      "profilePic": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    {
+      "id": "208",
+      "username": "sema_d",
+      "profilePic": "https://randomuser.me/api/portraits/women/26.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "4",
+      "user": {
+        "id": 404,
+        "username": "ayse_k",
+        "profilePic": "img/p2.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/women/56.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 405,
+        "username": "mehmet_o",
+        "profilePic": "img/p3.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/men/22.jpg"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 406,
+        "username": "selin_a",
+        "profilePic": "img/p4.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/women/65.jpg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 407,
+        "username": "can_b",
+        "profilePic": "img/p6.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/men/33.jpg"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 408,
+        "username": "deniz_s",
+        "profilePic": "img/p7.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/women/21.jpg"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 409,
+        "username": "ali_r",
+        "profilePic": "img/p8.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/men/41.jpg"
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 410,
+        "username": "emine_c",
+        "profilePic": "img/p9.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/women/12.jpg"
+    },
+    {
+      "id": "11",
+      "user": {
+        "id": 411,
+        "username": "furkan_m",
+        "profilePic": "img/p10.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    {
+      "id": "12",
+      "user": {
+        "id": 412,
+        "username": "zeynep_y",
+        "profilePic": "img/p11.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/women/27.jpg"
+    },
+    {
+      "id": "13",
+      "user": {
+        "id": 413,
+        "username": "emre_t",
+        "profilePic": "img/p12.jpg"
+      },
+      "image": "https://randomuser.me/api/portraits/men/36.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "401",
+      "username": "ayşe_k",
+      "profilePic": "https://randomuser.me/api/portraits/women/11.jpg"
+    },
+    {
+      "id": "402",
+      "username": "noah_s",
+      "profilePic": "https://randomuser.me/api/portraits/men/34.jpg"
+    },
+    {
+      "id": "403",
+      "username": "elif_d",
+      "profilePic": "https://randomuser.me/api/portraits/women/19.jpg"
+    },
+    {
+      "id": "404",
+      "username": "lucas_m",
+      "profilePic": "https://randomuser.me/api/portraits/men/22.jpg"
+    },
+    {
+      "id": "405",
+      "username": "can_y",
+      "profilePic": "https://randomuser.me/api/portraits/women/27.jpg"
+    },
+    {
+      "id": "406",
+      "username": "mia_r",
+      "profilePic": "https://randomuser.me/api/portraits/women/50.jpg"
+    },
+    {
+      "id": "407",
+      "username": "berke_t",
+      "profilePic": "https://randomuser.me/api/portraits/men/13.jpg"
+    },
+    {
+      "id": "408",
+      "username": "sophia_b",
+      "profilePic": "https://randomuser.me/api/portraits/women/42.jpg"
+    },
+    {
+      "id": "409",
+      "username": "emir_a",
+      "profilePic": "https://randomuser.me/api/portraits/men/28.jpg"
+    },
+    {
+      "id": "410",
+      "username": "liam_c",
+      "profilePic": "https://randomuser.me/api/portraits/men/18.jpg"
+    }
+  ]
+}
